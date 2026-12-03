@@ -23,7 +23,7 @@ repository               : "marc-peradalta-negre/marc-peradalta-negre.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "marc_profile_pic.png"
+  avatar           : "marc_profile_pic.jpg"
   name             : "Marc Peradalta-Negre"
   pronouns         : # example: "she/her"  
   bio              : "PhD Student in Climate Physics at the Universitat Politècnica de Catalunya"
