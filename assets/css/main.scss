@@ -35,3 +35,28 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Wider left sidebar that scrolls naturally with the page */
+@include breakpoint($large) {
+  .sidebar {
+    position: static !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: visible !important;
+    padding-top: 0 !important;
+    @include span(3 of 12);
+  }
+
+  .page,
+  .archive {
+    @include span(9 of 12 last);
+    @include prefix(0.5 of 12);
+    @include suffix(1 of 12);
+  }
+}
+
+@include breakpoint($x-large) {
+  .sidebar {
+    max-width: 320px !important;
+  }
+}
