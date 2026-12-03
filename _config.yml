@@ -28,7 +28,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "PhD Student in Climate Physics at the Universitat Politècnica de Catalunya"
   location         : "Barcelona, Catalonia, Spain"
-  employer         : "Universitat Politècnica de Catalunya - BarcelonaTECH"
+  employer         : #"Universitat Politècnica de Catalunya"
   uri              : # URL
   email            : "marc.peradalta@upc.edu" 
 
