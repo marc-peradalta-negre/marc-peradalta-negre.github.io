@@ -61,22 +61,75 @@
   }
 }
 
-/* Mediterranean Pine & Sage Palette */
+// /* Mediterranean Pine & Sage Palette */
+// :root {
+//   --global-base-color: #214e3e;                 /* Deep Forest Pine: headings & accents */
+//   --global-bg-color: #fafbf9;                   /* Warm Alabaster: page background */
+//   --global-footer-bg-color: #f2f5f3;            /* Soft Sage Mist */
+//   --global-border-color: #dce3df;               /* Subtle Sage-Gray dividers */
+//   --global-dark-border-color: #bcc9c2;
+//   --global-code-background-color: #f2f5f3;
+//   --global-code-text-color: #1f2924;
+//   --global-fig-caption-color: #52665e;
+//   --global-link-color: #2f6f56;                 /* Muted Sage: links */
+//   --global-link-color-hover: #16362b;           /* Dark Evergreen: link hover */
+//   --global-link-color-visited: #265c47;
+//   --global-masthead-link-color: #214e3e;        /* Deep Forest Pine: top menu */
+//   --global-masthead-link-color-hover: #3b7a62;  /* Sage: top menu hover */
+//   --global-text-color: #1f2924;                 /* Deep Charcoal-Pine: body text */
+//   --global-text-color-light: #52665e;           /* Muted Pine-Gray: dates & subtitles */
+//   --global-thead-color: #e8efea;                /* Soft Sage: table headers */
+// }
+
 :root {
-  --global-base-color: #214e3e;                 /* Deep Forest Pine: headings & accents */
-  --global-bg-color: #fafbf9;                   /* Warm Alabaster: page background */
-  --global-footer-bg-color: #f2f5f3;            /* Soft Sage Mist */
-  --global-border-color: #dce3df;               /* Subtle Sage-Gray dividers */
-  --global-dark-border-color: #bcc9c2;
-  --global-code-background-color: #f2f5f3;
-  --global-code-text-color: #1f2924;
-  --global-fig-caption-color: #52665e;
-  --global-link-color: #2f6f56;                 /* Muted Sage: links */
-  --global-link-color-hover: #16362b;           /* Dark Evergreen: link hover */
-  --global-link-color-visited: #265c47;
-  --global-masthead-link-color: #214e3e;        /* Deep Forest Pine: top menu */
-  --global-masthead-link-color-hover: #3b7a62;  /* Sage: top menu hover */
-  --global-text-color: #1f2924;                 /* Deep Charcoal-Pine: body text */
-  --global-text-color-light: #52665e;           /* Muted Pine-Gray: dates & subtitles */
-  --global-thead-color: #e8efea;                /* Soft Sage: table headers */
+    --global-base-color                 : #214e3e;
+    --global-bg-color                   : #f8faf8;
+    --global-footer-bg-color            : #edf3ef;
+    --global-border-color               : #d3dfd9;
+    --global-dark-border-color          : #b3c7bd;
+    --global-code-background-color      : #eef4f0;
+    --global-code-text-color            : #1b2a24;
+    --global-fig-caption-color          : #4a6359;
+    --global-link-color                 : #2a6f56;
+    --global-link-color-hover           : #14382b;
+    --global-link-color-visited         : #235c47;
+    --global-masthead-link-color        : #1b4335;
+    --global-masthead-link-color-hover  : #3b7a62;
+    --global-text-color                 : #1d2b25;
+    --global-text-color-light           : #4d665c;
+    --global-thead-color                : #e3ede7;
+}
+
+/* Apply Pine & Sage accents to titles, top bar, and sidebar */
+h1, h2, h3,
+.page__title,
+.archive__subtitle,
+.author__name {
+  color: #214e3e !important;
+}
+
+.page__content h2 {
+  border-bottom: 1px solid #d3dfd9;
+  padding-bottom: 0.25em;
+}
+
+/* Soft sage-tinted top navigation bar */
+.masthead {
+  background-color: #edf3ef !important;
+  border-bottom: 1px solid #cddad3 !important;
+}
+
+.greedy-nav {
+  background: transparent !important;
+}
+
+/* Subtle sage frame around headshot & unified green sidebar icons */
+.author__avatar img {
+  border: 3px solid #cfe0d7 !important;
+  padding: 2px;
+  background-color: #ffffff;
+}
+
+.author__urls i {
+  color: #2a6f56 !important;
 }
