@@ -25,3 +25,13 @@
 <script>localStorage.setItem("theme", "light"); document.documentElement.removeAttribute("data-theme");</script>
 
 <!-- end custom head snippets -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href^='http']").forEach(function (link) {
+      if (link.hostname !== window.location.hostname) {
+        link.setAttribute("target", "_blank");
+        link.setAttribute("rel", "noopener noreferrer");
+      }
+    });
+  });
+</script>
