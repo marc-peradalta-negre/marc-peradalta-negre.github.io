@@ -60,3 +60,23 @@
     max-width: 320px !important;
   }
 }
+
+/* Mediterranean Pine & Sage Palette */
+:root {
+  --global-base-color: #214e3e;                 /* Deep Forest Pine: headings & accents */
+  --global-bg-color: #fafbf9;                   /* Warm Alabaster: page background */
+  --global-footer-bg-color: #f2f5f3;            /* Soft Sage Mist */
+  --global-border-color: #dce3df;               /* Subtle Sage-Gray dividers */
+  --global-dark-border-color: #bcc9c2;
+  --global-code-background-color: #f2f5f3;
+  --global-code-text-color: #1f2924;
+  --global-fig-caption-color: #52665e;
+  --global-link-color: #2f6f56;                 /* Muted Sage: links */
+  --global-link-color-hover: #16362b;           /* Dark Evergreen: link hover */
+  --global-link-color-visited: #265c47;
+  --global-masthead-link-color: #214e3e;        /* Deep Forest Pine: top menu */
+  --global-masthead-link-color-hover: #3b7a62;  /* Sage: top menu hover */
+  --global-text-color: #1f2924;                 /* Deep Charcoal-Pine: body text */
+  --global-text-color-light: #52665e;           /* Muted Pine-Gray: dates & subtitles */
+  --global-thead-color: #e8efea;                /* Soft Sage: table headers */
+}
