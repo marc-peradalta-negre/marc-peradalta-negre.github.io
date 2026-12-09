@@ -228,12 +228,9 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
   talks:
     output: true
-    permalink: /:collection/:path/
+    permalink: /:outreach/:path/
 
 
 # These settings control how pages and collections are included in the site
