@@ -23,11 +23,15 @@ author_profile: true
         <hr />
         {% assign title_shown = true %}
       {% endunless %}
-      <p style="margin-bottom: 0.85em;">
+      <p style="margin-bottom: 0.95em;">
         ({{ post.date | date: "%Y" }}),
-        <strong>"{{ post.title }}"</strong>,
+        {% if post.paperurl %}
+          <strong><a href="{{ post.paperurl }}" target="_blank" rel="noopener">"{{ post.title }}"</a></strong>,
+        {% else %}
+          <strong>"{{ post.title }}"</strong>,
+        {% endif %}
         {{ post.authors }},
-        <em>{{ post.venue }}</em>.{% if post.paperurl %} (<a href="{{ post.paperurl }}" target="_blank" rel="noopener">link</a>){% endif %}
+        <em>{{ post.venue }}</em>.
       </p>
     {% endfor %}
   {% endfor %}
